@@ -1,0 +1,14 @@
+Order_ID,Product,Category,Region,Units,Price
+101,Laptop Pro,Electronics,North,4.0,800
+102,Cotton Shirt,Clothing,South,10.0,40
+103,Wireless Mouse,Electronics,East,8.0,25
+104,Python Book,Books,West,12.0,35
+105,Denim Jacket,Clothing,North,,70
+106,Gaming Laptop,Electronics,South,3.0,1200
+107,Data Book,Books,East,9.0,45
+108,Running Shoes,Clothing,West,6.0,90
+109,Smart Watch,Electronics,North,5.0,250
+110,SQL Guide,Books,South,15.0,30
+111,Laptop Stand,Electronics,East,,50
+112,Bluetooth Speaker,Electronics,West,7.0,120
+103,Wireless Mouse,Electronics,East,8.0,25

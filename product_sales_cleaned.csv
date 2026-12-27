@@ -1,0 +1,13 @@
+Order_ID,Product,Category,Region,Units,Price,Total_Sales,Order_Size
+101,Laptop Pro,Electronics,North,4.0,800,3200.0,High Value
+102,Cotton Shirt,Clothing,South,10.0,40,400.0,Regular
+103,Wireless Mouse,Electronics,East,8.0,25,200.0,Regular
+104,Python Book,Books,West,12.0,35,420.0,Regular
+105,Denim Jacket,Clothing,North,8.0,70,560.0,Regular
+106,Gaming Laptop,Electronics,South,3.0,1200,3600.0,High Value
+107,Data Book,Books,East,9.0,45,405.0,Regular
+108,Running Shoes,Clothing,West,6.0,90,540.0,Regular
+109,Smart Watch,Electronics,North,5.0,250,1250.0,High Value
+110,SQL Guide,Books,South,15.0,30,450.0,Regular
+111,Laptop Stand,Electronics,East,8.0,50,400.0,Regular
+112,Bluetooth Speaker,Electronics,West,7.0,120,840.0,Regular
